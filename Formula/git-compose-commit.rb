@@ -1,28 +1,28 @@
 class GitComposeCommit < Formula
   desc "Compose structured Git commit messages"
   homepage "https://github.com/demerphq/git-compose-commit"
-  version "0.4.1"
+  version "0.4.2"
   license "MIT"
 
   on_macos do
     on_intel do
-      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.1/git-compose-commit-v0.4.1-x86_64-apple-darwin.tar.gz"
-      sha256 "80cf11579123505195cf406a63db61aed58cb130291aed7e337fd508aac57875"
+      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.2/git-compose-commit-v0.4.2-x86_64-apple-darwin.tar.gz"
+      sha256 "bb01bd55a152c7a9bdb6af4b49f8f9624178f7ce173ee8b09d7b880a7efb8351"
     end
     on_arm do
-      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.1/git-compose-commit-v0.4.1-aarch64-apple-darwin.tar.gz"
-      sha256 "cdb69cfe524927d3c91397ffe21ea6c2f874186ed4ad95411d5349911e5787ed"
+      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.2/git-compose-commit-v0.4.2-aarch64-apple-darwin.tar.gz"
+      sha256 "58e92543c48fbf57020fab1898490feb94d893feec00acfd73f4a09f92f0cb10"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.1/git-compose-commit-v0.4.1-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "495cc740746df33121830802ecf7447536b9db95e3f79710df2b572578014170"
+      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.2/git-compose-commit-v0.4.2-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7cb15572abdc4571a6c2e5880ccdfc748f22f82605828cf172ae781532972155"
     end
     on_arm do
-      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.1/git-compose-commit-v0.4.1-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "3c0cf4fcd5e817781fe2cbc4a3f2c60e6187abf0cc624cee3e01f1657a3dd374"
+      url "https://github.com/demerphq/git-compose-commit/releases/download/v0.4.2/git-compose-commit-v0.4.2-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "71ce92b1b631a3157dd76405a469489241e75a8dd20caadfdc31cb4067ce129b"
     end
   end
 
